@@ -1,4 +1,4 @@
 Bienvenido a  CursoGitCompletoEjercicio wiki!
 
-[Instalacioness](Instalaciones)
+[Instalaciones](Instalaciones)
 
