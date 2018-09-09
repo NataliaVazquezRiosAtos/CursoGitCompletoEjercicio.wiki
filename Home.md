@@ -1,3 +1,3 @@
 Bienvenido a  CursoGitCompletoEjercicio wiki!
 
-[Inslalaciones](Inslalaciones)
+[Instalaciones](Instalaciones)
